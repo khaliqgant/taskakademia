@@ -230,3 +230,8 @@ If you encounter any issues or have questions:
 ---
 
 **Built with ❤️ for students who need AI assistance** 
+
+# Fuure Features
+- Student profile that takes in student age, education level, age, ethnicity. This will be fed to AI for better context
+- Also have an area where past works can be uploaded per project and in general
+to catch tone
