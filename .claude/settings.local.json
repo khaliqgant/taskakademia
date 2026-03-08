@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/Users/khaliqgant/.config/superpowers/skills/skills/using-skills/find-skills brainstorm)",
+      "Read(//Users/khaliqgant/.config/superpowers/skills/skills/collaboration/brainstorming/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
